@@ -1,6 +1,6 @@
 # Dashboard Ejecutivo — Pacientes de Subrogación (Fertilidad Integral)
 
-Sitio estático: un solo `index.html`, sin librerías externas. Corte de datos: 30-sep-2026.
+Sitio estático: un solo `index.html`, sin librerías externas. Corte de datos: 30-nov-2026.
 
 **Privacidad:** no contiene nombres completos ni datos de contacto. La sección «Revisión de pacientes — Grupos 2 y 3» muestra Nº de historia e iniciales. Se recomienda un repo **privado** (Pages privado requiere plan Pro/Team/Enterprise); si es público, cualquiera con el link verá las cifras.
 
